@@ -9,7 +9,7 @@ mathematics raises deep questions:
 * What is the role of a mathematician in today's world?
 * How will the culture of mathematical communities have to adapt?
 
-Our aim
+Our AIM
 -------
 
 We want to begin a discourse that helps students and early-career researchers

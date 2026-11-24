@@ -1,49 +1,75 @@
-AI in Mathematics
-=================
+Mathematics is changing. We'd rather shape it than watch it.
+============================================================
  
-Over the past few months, the rapid wave of AI developments has disrupted the
-usual way of doing mathematics. Reactions to this change vary widely, but the
-future of students and early-career mathematicians is uncertain, obscured by
-this new technological paradigm.
+**AIM Regensburg** is a series of talks, debates and discussions on how AI
+changes research, teaching, industry and the culture of mathematics.
  
-We are organising a series of events (a debate, a seminar, and possibly a
-panel discussion) to start an open discussion about what this means for
-students and early-career researchers: for their academic paths, their job
-prospects, and the way mathematical communities work.
- 
-Read more about our :doc:`vision <vision>`, or :doc:`get in touch <contact>`.
+Why are we organizing this?
+---------------------------
+The math world is changing rapidly, so we decided to create an opportunity to first understand this new technology and how it should be utlized,
+and to create an atmosphere where curiosity can breathe and a sense of "*okay great, let's do something about it*" could fester.
  
 Schedule
 --------
  
+Talks are in no particular order and subject to confirmation. Dates, times and
+rooms will follow.
+ 
 .. list-table::
    :header-rows: 1
-   :widths: 14 10 22 34 12
+   :widths: 12 8 24 44 12
  
    * - Date
      - Time
      - Speaker
      - Topic
      - Room
-   * - TBA
-     - TBA
-     - TBA
-     - Debate
-     - TBA
-   * - TBA
-     - TBA
-     - TBA
-     - Seminar
-     - TBA
-   * - TBA
-     - TBA
-     - TBA
-     - Panel discussion (tentative)
-     - TBA
- 
+   * - TBD
+     - TBD
+     - AIM Regensburg team
+     - The Leiden Declaration
+     - TBD
+   * - TBD
+     - TBD
+     - Florian Gammer
+     - How do math AI models think?
+     - TBD
+   * - TBD
+     - TBD
+     - TBA (math startup)
+     - How should math AI models think?
+     - TBD
+   * - TBD
+     - TBD
+     - Dr. Claudio Paganini
+     - Current usage of AI in math didactics and research
+     - TBD
+   * - TBD
+     - TBD
+     - Dr. Bastiaan Cnossen 
+     - Findings on aspects of AI safety
+     - TBD
+     
+.. grid:: 1 1 2 2
+   :gutter: 3
+
+   .. grid-item-card:: Read our vision
+      :link: vision
+      :link-type: doc
+
+      Why AI in mathematics needs an open conversation, and what we hope to
+      achieve.
+
+   .. grid-item-card:: Contact us
+      :link: contact
+      :link-type: doc
+
+      Questions, ideas, or a speaker we should invite? Get in touch.
+
 .. toctree::
+   :hidden:
    :maxdepth: 1
  
    vision
-   contactus
+   contact
  
