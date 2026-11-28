@@ -24,8 +24,8 @@ rooms will follow.
      - Speaker
      - Topic
      - Room
-   * - TBD
-     - TBD
+   * - 21.12.2026
+     - 18:00 
      - AIM Regensburg team
      - The Leiden Declaration
      - TBD
@@ -42,7 +42,7 @@ rooms will follow.
    * - TBD
      - TBD
      - Dr. Claudio Paganini
-     - Current usage of AI in math didactics and research
+     - Welcome to a Brave New World 
      - TBD
    * - TBD
      - TBD
