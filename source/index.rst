@@ -29,6 +29,11 @@ rooms will follow.
      - Dr. Claudio Paganini
      - Welcome to a Brave New World 
      - M103
+   * - 14.12.2026
+     - 18:00
+     - Dr. Bastiaan Cnossen
+     - How do math AI models think?
+     - M101
    * - 15.12.2026
      - 18:00
      - Florian Gammer
