@@ -49,11 +49,6 @@ rooms will follow.
      - TBA (math startup)
      - How should math AI models think?
      - TBD
-   * - TBD
-     - TBD
-     - Dr. Bastiaan Cnossen 
-     - Findings on aspects of AI safety
-     - TBD
      
 .. grid:: 1 1 2 2
    :gutter: 3
