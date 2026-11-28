@@ -24,6 +24,16 @@ rooms will follow.
      - Speaker
      - Topic
      - Room
+   * - 09.12.2026
+     - 18:00
+     - Dr. Claudio Paganini
+     - Welcome to a Brave New World 
+     - M103
+   * - 15.12.2026
+     - 18:00
+     - Florian Gammer
+     - How do math AI models think?
+     - M103
    * - 21.12.2026
      - 18:00 
      - AIM Regensburg team
@@ -31,18 +41,8 @@ rooms will follow.
      - TBD
    * - TBD
      - TBD
-     - Florian Gammer
-     - How do math AI models think?
-     - TBD
-   * - TBD
-     - TBD
      - TBA (math startup)
      - How should math AI models think?
-     - TBD
-   * - TBD
-     - TBD
-     - Dr. Claudio Paganini
-     - Welcome to a Brave New World 
      - TBD
    * - TBD
      - TBD
