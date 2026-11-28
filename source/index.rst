@@ -12,9 +12,6 @@ and to create an atmosphere where curiosity can breathe and a sense of "*okay gr
 Schedule
 --------
  
-Talks are in no particular order and subject to confirmation. Dates, times and
-rooms will follow.
- 
 .. list-table::
    :header-rows: 1
    :widths: 12 8 24 44 12
