@@ -32,12 +32,12 @@ rooms will follow.
    * - 14.12.2026
      - 18:00
      - Dr. Bastiaan Cnossen
-     - How do math AI models think?
+     - AI Safety
      - M101
    * - 15.12.2026
      - 18:00
      - Florian Gammer
-     - How do math AI models think?
+     - TBD
      - M103
    * - 21.12.2026
      - 18:00 
