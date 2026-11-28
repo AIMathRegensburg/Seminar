@@ -21,17 +21,17 @@ ethically into our work culture.
 Topics
 ------
 
+**Practices for integrating AI into pedagogy and research**
+   Strategies and methods for effectively incorporating AI into educational and research settings.
+
 **AI safety**
    AI alignment and mitigation of misuse.
 
 **Ethics of AI**
    Transparency and environmental impacts.
 
-**Technicalities**
-   Concepts used to train models to solve math-specific problems.
-
-**Usage of AI**
-   Practices for integrating AI into pedagogy.
+**Technical aspects of AI**
+   Concepts and techniques used to train AI models.
 
 Take part
 ---------
